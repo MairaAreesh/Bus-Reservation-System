@@ -1,0 +1,5 @@
+5001,101,1,A4,1,50,Cancelled,14-12-2026,Regular
+5002,103,1,A1;A2;A3;A4,4,160,Active,14-12-2026,Student
+5003,103,2,A7;A1,2,64,Active,14-12-2026,Student
+5004,103,1,B4;C3,2,80,Active,14-12-2026,Student
+5005,105,1,C10,1,40,Cancelled,19-12-2026,Student

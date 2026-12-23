@@ -1,0 +1,2 @@
+1,Saddar to Faizabad,08:00,BG-123,40,50
+2,Secteriate to Faizabad,09:00,MB-107,40,40

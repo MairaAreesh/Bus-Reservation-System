@@ -1,0 +1,11 @@
+===== ONLINE METRO BUS - E-TICKET =====
+Ticket No  : 5002
+Passenger  : aacil
+Route      : Saddar to Faizabad
+Bus No     : BG-123
+Departure  : 08:00
+Date       : 14-12-2026
+Seats      : A1;A2;A3;A4
+Fare type  : Student
+Total fare : Rs 160
+Status     : Active

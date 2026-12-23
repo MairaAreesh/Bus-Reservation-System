@@ -1,0 +1,11 @@
+===== ONLINE METRO BUS - E-TICKET =====
+Ticket No  : 5005
+Passenger  : Maira
+Route      : Saddar to Faizabad
+Bus No     : BG-123
+Departure  : 08:00
+Date       : 19-12-2026
+Seats      : C10
+Fare type  : Student
+Total fare : Rs 40
+Status     : Active

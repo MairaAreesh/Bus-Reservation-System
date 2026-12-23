@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="MetroBusReservation.vcxproj" Id="6e1581a0-54e2-455a-97e6-e5d8eb9c5a6e" />
+</Solution>
